@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthcare Made Simple | Home</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Connects the homepage to external JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Healthcare Made Simple</h1>
+        <p>Helping you understand healthcare, one step at a time.</p>
+    </header>
+
+    <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="insurance.html">Health Insurance</a>
+        <a href="appointments.html">Doctor Visits</a>
+        <a href="rights.html">Patient Rights</a>
+        <a href="resources.html">Resources</a>
+    </nav>
+
+    <main>
+
+        <section class="hero">
+            <h2>Welcome to Healthcare Made Simple</h2>
+
+            <p>Understanding healthcare can sometimes feel overwhelming.
+            This website was created to help individuals and families
+            understand health insurance, prepare for medical appointments,
+            learn about patient rights, and find helpful healthcare resources.</p>
+        </section>
+
+        <section class="interactive">
+            <h2>Let's Get to Know You</h2>
+
+            <p>Enter your first name for a personalized welcome message.</p>
+
+            <!-- Form calls the welcomeUser function in script.js -->
+            <form id="welcomeForm">
+                <label for="visitorName">First Name:</label>
+
+                <input type="text" id="visitorName"
+                       placeholder="Enter your first name">
+
+                <button type="submit">Welcome Me</button>
+            </form>
+
+            <p id="welcomeMessage" aria-live="polite"></p>
+        </section>
+
+        <section>
+            <h2>Explore Our Healthcare Topics</h2>
+
+            <div class="card-container">
+
+                <article class="card">
+                    <h3>Health Insurance</h3>
+                    <p>Learn about copayments, deductibles,
+                    coinsurance, and other common insurance terms.</p>
+                    <a href="insurance.html">Learn More</a>
+                </article>
+
+                <article class="card">
+                    <h3>Doctor Visits</h3>
+                    <p>Learn how to prepare for medical appointments
+                    and communicate with your healthcare provider.</p>
+                    <a href="appointments.html">Learn More</a>
+                </article>
+
+                <article class="card">
+                    <h3>Patient Rights</h3>
+                    <p>Understand your rights and responsibilities
+                    as a patient.</p>
+                    <a href="rights.html">Learn More</a>
+                </article>
+
+                <article class="card">
+                    <h3>Helpful Resources</h3>
+                    <p>Find reliable healthcare information
+                    and organizations that can help.</p>
+                    <a href="resources.html">Learn More</a>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Healthcare Made Simple</p>
+        <p>Created by Cassandra Gaboton | CINF201</p>
+        <p>For educational purposes only. Not medical advice.</p>
+    </footer>
+
+</body>
+</html>
