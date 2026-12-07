@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthcare Made Simple | Health Insurance</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Connects this page to external JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Healthcare Made Simple</h1>
+        <p>Understanding your health insurance.</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="insurance.html" class="active">Health Insurance</a>
+        <a href="appointments.html">Doctor Visits</a>
+        <a href="rights.html">Patient Rights</a>
+        <a href="resources.html">Resources</a>
+    </nav>
+
+    <main>
+
+        <section class="hero">
+            <h2>Understanding Health Insurance</h2>
+
+            <p>Health insurance helps cover the cost of medical care.
+            Understanding your insurance plan can help you make better
+            healthcare decisions and avoid unexpected medical bills.</p>
+        </section>
+
+        <section>
+            <h2>Common Health Insurance Terms</h2>
+
+            <div class="card-container">
+
+                <article class="card">
+                    <h3>Premium</h3>
+                    <p>The amount you pay regularly to maintain
+                    your health insurance coverage.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Deductible</h3>
+                    <p>The amount you may need to pay for covered
+                    healthcare services before your insurance begins
+                    sharing certain costs.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Copayment</h3>
+                    <p>A fixed amount you pay for a covered medical
+                    service, such as a doctor visit.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Coinsurance</h3>
+                    <p>The percentage of a covered medical service
+                    that you are responsible for paying.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Out-of-Pocket Maximum</h3>
+                    <p>The most you pay during a plan year for
+                    eligible covered services before your plan
+                    pays the full covered amount.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Provider Network</h3>
+                    <p>A group of doctors, hospitals, and other
+                    healthcare providers that contract with
+                    your insurance company.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="interactive">
+
+            <h2>Healthcare Cost Calculator</h2>
+
+            <p>Use this calculator to estimate your coinsurance
+            cost for a covered medical service after your deductible
+            has been met.</p>
+
+            <!-- This form connects to calculateInsurance in script.js -->
+
+            <form id="insuranceForm" novalidate>
+
+                <label for="medicalCost">
+                    Allowed Medical Service Cost ($):
+                </label>
+
+                <input type="number" id="medicalCost"
+                       placeholder="Example: 200"
+                       min="0" step="0.01">
+
+                <label for="coinsurance">
+                    Your Coinsurance Percentage:
+                </label>
+
+                <select id="coinsurance">
+                    <option value="">Select percentage</option>
+                    <option value="0">0%</option>
+                    <option value="10">10%</option>
+                    <option value="20">20%</option>
+                    <option value="30">30%</option>
+                    <option value="40">40%</option>
+                    <option value="50">50%</option>
+                </select>
+
+                <button type="submit">Calculate Cost</button>
+
+                <button type="reset">Reset</button>
+
+            </form>
+
+            <div id="insuranceResult" aria-live="polite"></div>
+
+            <p><small>This calculator provides an estimate only.
+            Actual costs depend on your insurance plan, copayments,
+            deductible, network and coverage.</small></p>
+
+        </section>
+
+        <section class="card">
+            <h2>Helpful Insurance Tips</h2>
+
+            <ul>
+                <li>Check whether your doctor accepts your insurance.</li>
+                <li>Review your deductible and copayments.</li>
+                <li>Ask about estimated costs before receiving services.</li>
+                <li>Review your explanation of benefits after appointments.</li>
+                <li>Contact your insurance company if you have questions.</li>
+            </ul>
+
+            <!-- Reference for health insurance terminology -->
+
+            <p>Additional information:
+                <a href="https://urldefense.com/v3/__https://www.healthcare.gov/glossary/__;!!ImrjaIx7aFlmhR9N8wyi6OhRV68o!U5EjyquvlZH874H6JqW1O3cEl1Dfh92dM6t2TTMC__yTNG_tiTz-A-Z6hBZdqfuYpqOxlsEjUbmSZZzbfoQQnw$ "
+                   target="_blank" rel="noopener noreferrer">
+                    HealthCare.gov Insurance Glossary
+                </a>
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Healthcare Made Simple</p>
+        <p>Created by Cassandra Gaboton | CINF201</p>
+        <p>For educational purposes only. Not medical advice.</p>
+    </footer>
+
+</body>
+</html>
