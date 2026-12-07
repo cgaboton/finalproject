@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthcare Made Simple | Doctor Visits</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Connects this page to external JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Healthcare Made Simple</h1>
+        <p>Helping you prepare for medical appointments.</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="insurance.html">Health Insurance</a>
+        <a href="appointments.html" class="active">Doctor Visits</a>
+        <a href="rights.html">Patient Rights</a>
+        <a href="resources.html">Resources</a>
+    </nav>
+
+    <main>
+
+        <section class="hero">
+            <h2>Preparing for Doctor Visits</h2>
+
+            <p>Going to the doctor can sometimes be stressful.
+            Being prepared before your appointment can help you
+            feel more comfortable, communicate your concerns,
+            and make the most of your visit.</p>
+        </section>
+
+        <section>
+            <h2>Before, During, and After Your Appointment</h2>
+
+            <div class="card-container">
+
+                <article class="card">
+                    <h3>Before Your Appointment</h3>
+                    <p>Confirm your appointment time, gather your
+                    insurance information, and write down any
+                    symptoms or concerns you want to discuss.</p>
+                </article>
+
+                <article class="card">
+                    <h3>What to Bring</h3>
+                    <p>Bring your identification, insurance card,
+                    medication list, and any relevant medical
+                    records or test results.</p>
+                </article>
+
+                <article class="card">
+                    <h3>During Your Appointment</h3>
+                    <p>Be honest about your symptoms, ask questions,
+                    and request clarification if you do not
+                    understand something.</p>
+                </article>
+
+                <article class="card">
+                    <h3>After Your Appointment</h3>
+                    <p>Review your doctor's instructions, schedule
+                    follow-up appointments, and contact your
+                    provider if you have additional questions.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="interactive">
+
+            <h2>Interactive Appointment Checklist</h2>
+
+            <p>Check off each item as you prepare for your
+            upcoming medical appointment.</p>
+
+            <!-- JavaScript uses an array and loop to
+                 generate the appointment checklist -->
+
+            <div id="appointmentChecklist"></div>
+
+            <!-- Buttons connect to functions in script.js -->
+
+            <button type="button" id="checkProgress">
+                Check My Progress
+            </button>
+
+            <button type="button" id="resetChecklist">
+                Reset Checklist
+            </button>
+
+            <p id="checklistResult" aria-live="polite"></p>
+
+        </section>
+
+        <section class="card">
+
+            <h2>Questions to Ask Your Doctor</h2>
+
+            <ul>
+                <li>What could be causing my symptoms?</li>
+                <li>Do I need any additional tests?</li>
+                <li>What treatment options are available?</li>
+                <li>Are there any medication side effects?</li>
+                <li>When should I schedule a follow-up?</li>
+                <li>What symptoms should I be concerned about?</li>
+            </ul>
+
+            <!-- Additional educational resource -->
+
+            <p>For more health information, visit
+                <a href="https://urldefense.com/v3/__https://medlineplus.gov/__;!!ImrjaIx7aFlmhR9N8wyi6OhRV68o!X2Rlxr8t765_nMlT_l4zPgohIebKGdejNEHOeESKshfYgRTbO31Cojc15twpAxiMeNMfOICi_L3MS_ec3VE38A$ "
+                   target="_blank" rel="noopener noreferrer">
+                    MedlinePlus
+                </a>.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Healthcare Made Simple</p>
+        <p>Created by Cassandra Gaboton | CINF201</p>
+        <p>For educational purposes only. Not medical advice.</p>
+    </footer>
+
+</body>
+</html>
