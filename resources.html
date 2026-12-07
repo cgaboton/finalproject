@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthcare Made Simple | Resources</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Connects this page to external JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Healthcare Made Simple</h1>
+        <p>Connecting you with helpful healthcare resources.</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="insurance.html">Health Insurance</a>
+        <a href="appointments.html">Doctor Visits</a>
+        <a href="rights.html">Patient Rights</a>
+        <a href="resources.html" class="active">Resources</a>
+    </nav>
+
+    <main>
+
+        <section class="hero">
+
+            <h2>Helpful Healthcare Resources</h2>
+
+            <p>Finding reliable healthcare information can
+            sometimes be difficult. This page provides helpful
+            websites and organizations that can assist individuals
+            and families with their healthcare needs.</p>
+
+        </section>
+
+        <section class="interactive">
+
+            <h2>Find the Right Resource for You</h2>
+
+            <p>Select a healthcare topic below to receive
+            personalized resource recommendations.</p>
+
+            <!-- Dropdown connects to the showResources
+                 function in script.js -->
+
+            <label for="resourceCategory">
+                What do you need help with?
+            </label>
+
+            <select id="resourceCategory">
+
+                <option value="">Select a topic</option>
+
+                <option value="insurance">
+                    Health Insurance
+                </option>
+
+                <option value="medical">
+                    Medical Information
+                </option>
+
+                <option value="rights">
+                    Patient Rights
+                </option>
+
+                <option value="financial">
+                    Affordable Healthcare
+                </option>
+
+                <option value="mental">
+                    Mental Health Support
+                </option>
+
+            </select>
+
+            <button type="button" id="findResources">
+                Find Resources
+            </button>
+
+            <button type="button" id="resetResources">
+                Reset
+            </button>
+
+            <!-- JavaScript displays recommendations here -->
+
+            <div id="resourceResult" aria-live="polite"></div>
+
+        </section>
+
+        <section>
+
+            <h2>Recommended Healthcare Websites</h2>
+
+            <div class="card-container">
+
+                <article class="card">
+
+                    <h3>HealthCare.gov</h3>
+
+                    <p>Learn about health insurance coverage,
+                    Marketplace plans, enrollment, and
+                    financial assistance.</p>
+
+                    <a href="https://urldefense.com/v3/__https://www.healthcare.gov/__;!!ImrjaIx7aFlmhR9N8wyi6OhRV68o!WkCouK1_P022OAetS23D3LPUut9RvN5U5-3GMGLXPtVCnmab5uDTz9Dxle7_96TK4jm7NG8JsjMagm-c4-bWEQ$ "
+                       target="_blank" rel="noopener noreferrer">
+                        Visit Website
+                    </a>
+
+                </article>
+
+                <article class="card">
+
+                    <h3>MedlinePlus</h3>
+
+                    <p>Find reliable information about health
+                    conditions, medications, medical tests,
+                    and wellness.</p>
+
+                    <a href="https://urldefense.com/v3/__https://medlineplus.gov/__;!!ImrjaIx7aFlmhR9N8wyi6OhRV68o!WkCouK1_P022OAetS23D3LPUut9RvN5U5-3GMGLXPtVCnmab5uDTz9Dxle7_96TK4jm7NG8JsjMagm8Vm55_wg$ "
+                       target="_blank" rel="noopener noreferrer">
+                        Visit Website
+                    </a>
+
+                </article>
+
+                <article class="card">
+
+                    <h3>Medicaid</h3>
+
+                    <p>Learn about healthcare coverage for
+                    eligible individuals and families with
+                    limited income.</p>
+
+                    <a href="https://urldefense.com/v3/__https://www.medicaid.gov/__;!!ImrjaIx7aFlmhR9N8wyi6OhRV68o!WkCouK1_P022OAetS23D3LPUut9RvN5U5-3GMGLXPtVCnmab5uDTz9Dxle7_96TK4jm7NG8JsjMagm9vliZhEw$ "
+                       target="_blank" rel="noopener noreferrer">
+                        Visit Website
+                    </a>
+
+                </article>
+
+                <article class="card">
+
+                    <h3>New York State of Health</h3>
+
+                    <p>Explore health insurance options and
+                    enrollment assistance for New York
+                    State residents.</p>
+
+                    <a href="https://urldefense.com/v3/__https://nystateofhealth.ny.gov/__;!!ImrjaIx7aFlmhR9N8wyi6OhRV68o!WkCouK1_P022OAetS23D3LPUut9RvN5U5-3GMGLXPtVCnmab5uDTz9Dxle7_96TK4jm7NG8JsjMagm_sYd6-5g$ "
+                       target="_blank" rel="noopener noreferrer">
+                        Visit Website
+                    </a>
+
+                </article>
+
+                <article class="card">
+
+                    <h3>U.S. Department of Health and Human Services</h3>
+
+                    <p>Learn about healthcare programs,
+                    patient privacy, and health information
+                    protections.</p>
+
+                    <a href="https://urldefense.com/v3/__https://www.hhs.gov/__;!!ImrjaIx7aFlmhR9N8wyi6OhRV68o!WkCouK1_P022OAetS23D3LPUut9RvN5U5-3GMGLXPtVCnmab5uDTz9Dxle7_96TK4jm7NG8JsjMagm-BuRsK3Q$ "
+                       target="_blank" rel="noopener noreferrer">
+                        Visit Website
+                    </a>
+
+                </article>
+
+                <article class="card">
+
+                    <h3>Find a Health Center</h3>
+
+                    <p>Locate community health centers that
+                    provide medical services, including
+                    options for uninsured patients.</p>
+
+                    <a href="https://urldefense.com/v3/__https://findahealthcenter.hrsa.gov/__;!!ImrjaIx7aFlmhR9N8wyi6OhRV68o!WkCouK1_P022OAetS23D3LPUut9RvN5U5-3GMGLXPtVCnmab5uDTz9Dxle7_96TK4jm7NG8JsjMagm8xixsfRQ$ "
+                       target="_blank" rel="noopener noreferrer">
+                        Visit Website
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="card">
+
+            <h2>Tips for Finding Reliable Health Information</h2>
+
+            <ul>
+                <li>Use trusted government and medical websites.</li>
+                <li>Check when the information was last updated.</li>
+                <li>Be cautious of misleading health claims.</li>
+                <li>Compare information from reliable sources.</li>
+                <li>Discuss medical concerns with your healthcare provider.</li>
+            </ul>
+
+        </section>
+
+        <section class="card">
+
+            <h2>References and Credits</h2>
+
+            <p>The following organizations were used as
+            educational references for this website:</p>
+
+            <ul>
+                <li>
+                    <a href="https://urldefense.com/v3/__https://www.healthcare.gov/__;!!ImrjaIx7aFlmhR9N8wyi6OhRV68o!WkCouK1_P022OAetS23D3LPUut9RvN5U5-3GMGLXPtVCnmab5uDTz9Dxle7_96TK4jm7NG8JsjMagm-c4-bWEQ$ ">
+                        HealthCare.gov
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://urldefense.com/v3/__https://medlineplus.gov/__;!!ImrjaIx7aFlmhR9N8wyi6OhRV68o!WkCouK1_P022OAetS23D3LPUut9RvN5U5-3GMGLXPtVCnmab5uDTz9Dxle7_96TK4jm7NG8JsjMagm8Vm55_wg$ ">
+                        MedlinePlus
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://urldefense.com/v3/__https://www.hhs.gov/__;!!ImrjaIx7aFlmhR9N8wyi6OhRV68o!WkCouK1_P022OAetS23D3LPUut9RvN5U5-3GMGLXPtVCnmab5uDTz9Dxle7_96TK4jm7NG8JsjMagm-BuRsK3Q$ ">
+                        U.S. Department of Health and Human Services
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://urldefense.com/v3/__https://www.health.ny.gov/__;!!ImrjaIx7aFlmhR9N8wyi6OhRV68o!WkCouK1_P022OAetS23D3LPUut9RvN5U5-3GMGLXPtVCnmab5uDTz9Dxle7_96TK4jm7NG8JsjMagm_Rdn0mzg$ ">
+                        New York State Department of Health
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://urldefense.com/v3/__https://www.medicaid.gov/__;!!ImrjaIx7aFlmhR9N8wyi6OhRV68o!WkCouK1_P022OAetS23D3LPUut9RvN5U5-3GMGLXPtVCnmab5uDTz9Dxle7_96TK4jm7NG8JsjMagm9vliZhEw$ ">
+                        Medicaid.gov
+                    </a>
+                </li>
+            </ul>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Healthcare Made Simple</p>
+        <p>Created by Cassandra Gaboton | CINF201</p>
+        <p>For educational purposes only. Not medical advice.</p>
+    </footer>
+
+</body>
+</html>
