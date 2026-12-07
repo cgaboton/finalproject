@@ -1,0 +1,212 @@
+/* Healthcare Made Simple - Final Project */
+/* General website styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f8fa;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background-color: #176b87;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+header p {
+    margin: 10px 0 0;
+}
+
+/* Navigation */
+
+nav {
+    background-color: #104c60;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: #27899e;
+}
+
+/* Main content */
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #176b87;
+}
+
+.hero {
+    background-color: #e1f1f5;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Healthcare topic cards */
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    border-top: 5px solid #27899e;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+    color: #176b87;
+}
+
+.card a {
+    color: #176b87;
+    font-weight: bold;
+}
+
+/* JavaScript interactive sections */
+
+.interactive {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 5px solid #27899e;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+input:not([type="checkbox"]),
+select,
+textarea {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #aaaaaa;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    background-color: #176b87;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #104c60;
+}
+
+/* Dynamic JavaScript output */
+
+#welcomeMessage,
+#insuranceResult,
+#checklistResult,
+#resourceResult {
+    color: #104c60;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.error {
+    color: #b00020 !important;
+}
+
+.success {
+    color: #237a45 !important;
+}
+
+/* Footer */
+
+footer {
+    background-color: #104c60;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* Responsive design for mobile devices */
+
+@media screen and (max-width: 768px) {
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav a {
+        border-bottom: 1px solid #ffffff33;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    .hero,
+    .interactive,
+    .card {
+        padding: 20px;
+    }
+
+    button {
+        width: 100%;
+        margin: 5px 0;
+    }
+}
